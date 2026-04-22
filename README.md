@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Nour Eldin Elhanouney 👋
 
-<!--
-**NourAldeen001/NourAldeen001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Junior Java Backend Developer (Spring Boot)
 
-Here are some ideas to get you started:
+🚀 Building scalable REST APIs & backend systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Passionate about clean architecture & real-world projects
+
+---
+
+## 🛠️ Tech Stack
+- Java, Spring Boot, Spring MVC
+- Spring Security (JWT)
+- Spring Data JPA, Hibernate
+- MySQL
+- Git & GitHub
+- Postman, REST APIs
+
+---
+
+## 📌 Current Focus
+- Building production-ready REST APIs
+- Improving system design skills
+- Learning microservices & Docker
+
+---
+
+## 🚀 Featured Projects
+
+### 📝 Blog REST API
+- Spring Boot REST API with JWT authentication
+- CRUD posts & comments
+- Pagination & filtering
+- Global exception handling
+
+---
+
+## 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/noureldin-elhanouney/
